@@ -8,11 +8,15 @@ A small ESP32-C3 controller for a Milquino baby-formula machine. It talks to the
 
 | The Milquino machine | Main screen at start | Main screen, 240 ml |
 | --- | --- | --- |
-| ![Milquino machine](images/milquino-machine.jpg) | ![Main screen before a setting is chosen](images/screen-main-unset.jpg) | ![Main screen showing 240 ml](images/screen-main-240ml.jpg) |
+| ![Milquino machine](images/milquino-machine.jpg<img width="1627" height="2137" alt="IMG_20261219_191259" src="https://github.com/user-attachments/assets/07012d42-e875-43ed-9793-1cbb3d529778" />
+) | ![Main screen before a setting is chosen](images/screen-main-unset.jpg<img width="1542" height="965" alt="IMG_20261219_190903" src="https://github.com/user-attachments/assets/06a14a1c-d0c3-4ef6-ba1c-63c272f2cb96" />
+) | ![Main screen showing 240 ml](images/screen-main-240ml.jpg<img width="1568" height="1011" alt="IMG_20261219_190942" src="https://github.com/user-attachments/assets/2da06beb-b97d-4e27-a568-f926c2d9d1f1" />
+) |
 
 No connection screen (milk bottle with a blinking cross):
 
-![No WiFi screen](images/screen-no-wifi.jpg)
+![No WiFi screen](images/screen-no-wifi.jpg<img width="1542" height="965" alt="IMG_20261219_190903" src="https://github.com/user-attachments/assets/f7a515a7-61e2-4770-be63-e985183fe2ee" />
+)
 
 ## Features
 
