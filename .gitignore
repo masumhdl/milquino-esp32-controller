@@ -1,0 +1,11 @@
+# Never commit your Wi-Fi credentials
+secrets.h
+
+# Editor / OS / build files
+.vscode/
+.idea/
+build/
+*.bin
+*.elf
+.DS_Store
+Thumbs.db
